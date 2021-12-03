@@ -1,1 +1,1 @@
-Hei! Velkommen til feikpico wiki!
+Hei! Velkommen til feikpico wiki! Feikpico er #gøy!
